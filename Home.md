@@ -13,6 +13,7 @@ The Jetty embedded has a jetty.xml for the configuration. This configuration has
 `at org.eclipse.jetty.xml.XmlConfiguration$configure.call(Unknown Source)`
 `at com.sahlbach.gradle.plugins.jettyEclipse.JettyEclipseRun.applyJettyXml(JettyEclipseRun.groovy:533)`
 `at com.sahlbach.gradle.plugins.jettyEclipse.JettyEclipseRun.startJetty(JettyEclipseRun.groovy:318)`
+
 This is the line of jetty.xml where the exception is thrown:
 
 `<New id="relevante" class="org.eclipse.jetty.plus.jndi.Resource">`
@@ -26,6 +27,7 @@ This is the line of jetty.xml where the exception is thrown:
         `</New>`
      `</Arg>`
 `</New>`
+
 The mysql connector is a dependency of gradle and I don't know if I need to place the connector into a local address (in addition to as dependency in gradle).
 
 `jettyEclipse {`
